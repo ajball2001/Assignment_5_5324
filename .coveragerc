@@ -1,0 +1,11 @@
+[run]
+source = app
+omit =
+    */tests/*
+
+[report]
+fail_under = 85
+show_missing = true
+
+[html]
+directory = htmlcov
